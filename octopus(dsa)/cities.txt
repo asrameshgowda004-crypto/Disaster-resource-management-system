@@ -1,0 +1,4 @@
+3
+Ballari 450000
+Hospet 300000
+Raichur 500000
